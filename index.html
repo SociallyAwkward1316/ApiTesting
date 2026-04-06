@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>API Homework – Simple Country Info</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- STEP 1 -->
+    <main class="page">
+
+      <!-- STEP 2 -->
+      <section class="card">
+
+        <!-- STEP 3 -->
+        <h1>Simple Country Info Viewer</h1>
+
+        <!-- STEP 4 -->
+        <p class="subtitle">
+          Enter a country name below to fetch real-time data from an API.
+        </p>
+
+        <!-- STEP 5 -->
+        <div class="field-row">
+
+          <!-- STEP 6 -->
+          <label for="countryInput">Country name</label>
+
+          <!-- STEP 7 -->
+          <input
+            id="countryInput"
+            type="text"
+            placeholder="e.g. United States, Japan, Brazil"
+          />
+
+          <!-- STEP 8 -->
+          <button id="searchCountryBtn" class="btn primary">
+            Search Country
+          </button>
+
+        </div>
+
+        <!-- STEP 9 -->
+        <div class="info-block">
+
+          <!-- STEP 10 -->
+          <h2 id="countryNameDisplay"></h2>
+          <p id="countryCapitalDisplay"></p>
+          <p id="countryRegionDisplay"></p>
+          <p id="countryPopulationDisplay"></p>
+
+        </div>
+
+        <!-- STEP 11 -->
+        <p id="countryStatusMessage" class="status-message"></p>
+
+        <!-- STEP 12 -->
+        <p class="hint">
+          Open homework.js and follow each STEP. Use DevTools → Network to see the request to restcountries.com.
+        </p>
+
+      </section>
+    </main>
+
+    <!-- STEP 13 -->
+    <script src="script.js"></script>
+  </body>
+</html>
